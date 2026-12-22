@@ -1,0 +1,151 @@
+{
+  "generated_at_utc": "2026-12-22T19:50:03Z",
+  "first_day": "2026-09-02",
+  "last_day": "2026-11-30",
+  "days": 90,
+  "rows": {
+    "half_hours": 4320,
+    "half_hours_with_demand": 4236,
+    "half_hours_with_generation": 4218,
+    "half_hours_with_neither": 52,
+    "half_hours_with_demand_trade_and_fuels": 4162,
+    "of_those_with_every_fuel_reported": 2804,
+    "of_those_with_coal_blank_counted_as_zero": 1358,
+    "half_hours_with_trade_on_days_missing_some": {
+      "2026-10-23": 44,
+      "2026-10-24": 28
+    },
+    "station_days": 540
+  },
+  "demand": {
+    "mean_mw": 4239.97,
+    "peak_mw": 5910.2,
+    "peak_utc": "2026-11-16T17:30:00Z"
+  },
+  "generation_reported_by_fuel_gwh": {
+    "total": 5750.27,
+    "wind": 3101.59,
+    "gas": 1842.33,
+    "oil": 492.98,
+    "labelled_peat": 118.12,
+    "labelled_coal": 17.54,
+    "other": 9.8,
+    "river_hydro": 87.6,
+    "pumped_storage": 80.31
+  },
+  "highest_half_hour_mw": {
+    "gas": 1949.0,
+    "oil": 470.0,
+    "coal": 261.6,
+    "peat": 206.1,
+    "other fuels": 214.7,
+    "wind": 3592.7,
+    "river hydro": 103.0,
+    "pumped storage": 293.7
+  },
+  "wind_share_of_demand_pct": 34.57,
+  "wind_share_of_reported_generation_pct": 53.94,
+  "where_demand_was_met_gwh": {
+    "demand": 8829.43,
+    "generation_reported_by_fuel": 5664.45,
+    "net_imports": 1091.45,
+    "used_for_pumping": -116.79,
+    "unexplained": 2190.33,
+    "unexplained_pct": 24.81
+  },
+  "unexplained_below_zero": {
+    "half_hours": 9,
+    "lowest_mw": -499.2,
+    "lowest_utc": "2026-10-26T03:00:00Z"
+  },
+  "windy_and_calm_days": {
+    "windy_means": "the four Atlantic stations averaged 15 knots or more",
+    "calm_means": "they averaged under 9 knots",
+    "windy": {
+      "days": 17,
+      "half_hours": 760,
+      "atlantic_wind_kt": 18.25,
+      "demand_mw": 4134.7,
+      "wind_mw": 2364.58,
+      "gas_mw": 539.1,
+      "other_fuels_mw": 277.64,
+      "net_imports_mw": 222.06,
+      "used_for_pumping_mw": -49.56,
+      "unexplained_mw": 780.88
+    },
+    "calm": {
+      "days": 23,
+      "half_hours": 1086,
+      "atlantic_wind_kt": 6.11,
+      "demand_mw": 4305.63,
+      "wind_mw": 490.17,
+      "gas_mw": 1188.35,
+      "other_fuels_mw": 518.18,
+      "net_imports_mw": 822.39,
+      "used_for_pumping_mw": -56.38,
+      "unexplained_mw": 1342.93
+    },
+    "calm_minus_windy": {
+      "demand_mw": 170.93,
+      "wind_mw": -1874.41,
+      "gas_mw": 649.25,
+      "other_fuels_mw": 240.53,
+      "net_imports_mw": 600.33,
+      "used_for_pumping_mw": -6.82,
+      "unexplained_mw": 562.05
+    }
+  },
+  "carbon_g_per_kwh": {
+    "average": 216.09,
+    "if_the_peat_is_biomass_counted_as_zero": 194.31,
+    "if_the_unexplained_electricity_were_carbon_free": 156.62,
+    "if_it_were_all_gas": 268.16,
+    "if_it_were_all_oil": 360.18,
+    "plain_average_of_half_hours": 234.77,
+    "highest_half_hour": 544.27,
+    "assumed_factors": {
+      "fossil_gas_mw": 400.0,
+      "fossil_oil_mw": 730.0,
+      "fossil_hard_coal_mw": 920.0,
+      "fossil_peat_mw": 1060.0,
+      "others_mw": 450.0,
+      "wind_onshore_mw": 0.0,
+      "hydro_ror_mw": 0.0,
+      "hydro_pumped_gen_mw": 0.0
+    }
+  },
+  "correlations_across_the_90_days": {
+    "wind_speed_and_wind_output": 0.9088,
+    "heating_need_and_demand": 0.7238,
+    "wind_share_and_carbon": -0.9922
+  },
+  "months": [
+    {
+      "month": "2026-09",
+      "days": 29,
+      "mean_demand_mw": 3957.9,
+      "mean_temp_c": 15.06,
+      "atlantic_wind_kt": 12.63,
+      "wind_share_of_reported_generation_pct": 59.58,
+      "carbon_g_per_kwh": 191.18
+    },
+    {
+      "month": "2026-10",
+      "days": 31,
+      "mean_demand_mw": 4169.85,
+      "mean_temp_c": 11.62,
+      "atlantic_wind_kt": 12.96,
+      "wind_share_of_reported_generation_pct": 58.62,
+      "carbon_g_per_kwh": 188.61
+    },
+    {
+      "month": "2026-11",
+      "days": 30,
+      "mean_demand_mw": 4577.7,
+      "mean_temp_c": 7.97,
+      "atlantic_wind_kt": 9.62,
+      "wind_share_of_reported_generation_pct": 45.14,
+      "carbon_g_per_kwh": 261.4
+    }
+  ]
+}

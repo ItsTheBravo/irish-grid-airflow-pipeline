@@ -1,0 +1,48 @@
+Station Name: DUBLIN AIRPORT
+Station Height: 71 M 
+Latitude:53.428  ,Longitude: -6.241
+
+
+  date     - 00 to 00 UTC
+  imaxdy   - Max temperature indicator
+  maxtp    - Maximum Air Temperature (C)
+  imindy   - Min temperature indicator
+  mintp    - Minimum Air Temperature (C)
+  igmin    - Grass Min temperature indicator
+  gmin     - Grass Minimum Temperature (C) from 09:01 yesterday to 09:00 today
+  irrd     - Indicator for daily tabulated rain (00hr-24hrZ)
+  rain     - Precipitation Amount (mm)
+  soil     - Mean 10cm Soil Temperature (C)
+  wdsp     - Mean Wind Speed (knot)
+  iffhm    - Indicator for max ten minute mean wind speed cf iddhg
+  hm       - Highest ten minute mean wind speed (knot)
+  iddhm    - Indicator for direction over max ten minute mean wind cf iddhg
+  ddhm     - Wind Direction at max 10 min. mean (deg)
+  iffhg    - Indicator for wind speed at the time of the max gust cf iddhg
+  hg       - Highest Gust (knot)
+  cbl      - Mean CBL Pressure (hpa)
+  sun      - Sunshine duration (hours)
+  g_rad    - Global Radiation (j/cm sq.)
+  pe       - Potential Evapotranspiration (mm)
+  evap     - Evaporation (mm)
+  smd_wd   - Soil Moisture Deficits (mm) well drained
+  smd_md   - Soil Moisture Deficits (mm) moderately drained
+  smd_pd   - Soil Moisture Deficits (mm) poorly drained
+
+Code  Temperature (imaxdy, imindy, igmin)  Rain (irrd)                        Wind (iffhm, iddhm, iffhg)
+----  ------------------------------------  -------------------------------  ---------------------------------
+  0   Positive                              Satisfactory                       Record satisfactory
+  1   Negative                              Deposition                         Record defective or not recorded
+  2   Estimated                             Trace or sum of precipition        Record partially defective
+  3   Negative estimated                    Trace or sum of deposition
+  4   Not available                         Estimate precipitation
+  5                                         Estimate deposition
+  6                                         Estimate trace of precipitation
+  7                                         Estimate trace of deposition
+  8                                         Not available
+111   Investigation required                Investigation required             Investigation required
+
+date,ind,maxtp,ind,mintp,igmin,gmin,ind,rain,cbl,wdsp,ind,hm,ind,ddhm,ind,hg,sun,dos,g_rad,soil,pe,evap,smd_wd,smd_md,smd_pd
+23-oct-2026,0,9.9,0,5.8,0,5.3,0,20.3,994.5,15.2,0,27,0,290,0,35,4.8,0,670,8.575,0.7,1.1,0.0,-10.0,-10.0
+24-oct-2026,0,14.5,0,6.4,0,4.2,0,9.1,987.5,14.1,0,27,0,270,0,44,0.0,0,140,8.800,0.8,1.1,0.0,-8.3,-10.0
+25-oct-2026,0,11.3,0,7.6,0,6.2,0,0.3,988.0,18.8,0,28,0,270,0,44,7.1,0,705,7.925,1.7,2.3,1.4,1.4,-8.1

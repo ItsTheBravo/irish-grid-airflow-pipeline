@@ -1,0 +1,56 @@
+{
+  "captured_at_utc": "2026-12-22T09:27:43Z",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "window_start_utc": "2026-09-02",
+  "window_end_utc": "2026-11-30",
+  "window_days": 90,
+  "archives": {
+    "entsoe_ie_grid": {
+      "file": "data/archive/entsoe_ie_public_power_20260902_20261130.json.gz",
+      "source_endpoint": "https://api.energy-charts.info/public_power",
+      "country": "ie",
+      "half_hour_intervals": 4320,
+      "bytes_gz": 102208,
+      "sha256": "18c871011ef7fa10b2895cd62927a72dd2ac4615ca2bc69252ebc9069074f5db"
+    },
+    "met_eireann_weather": {
+      "file": "data/archive/met_eireann_synoptic_daily_20260902_20261130.csv.gz",
+      "source_endpoint": "https://clidata.met.ie/cli/climate_data/webdata",
+      "stations": [
+        {
+          "station_id": "532",
+          "station_name": "Dublin Airport",
+          "coastal_zone": "EAST_COAST"
+        },
+        {
+          "station_id": "3904",
+          "station_name": "Cork Airport",
+          "coastal_zone": "SOUTH_COAST"
+        },
+        {
+          "station_id": "518",
+          "station_name": "Shannon Airport",
+          "coastal_zone": "SHANNON_ESTUARY"
+        },
+        {
+          "station_id": "2275",
+          "station_name": "Valentia Observatory",
+          "coastal_zone": "ATLANTIC_WEST"
+        },
+        {
+          "station_id": "2375",
+          "station_name": "Belmullet",
+          "coastal_zone": "ATLANTIC_WEST"
+        },
+        {
+          "station_id": "1575",
+          "station_name": "Malin Head",
+          "coastal_zone": "ATLANTIC_NORTH"
+        }
+      ],
+      "station_day_rows": 540,
+      "bytes_gz": 11931,
+      "sha256": "9e1bfb9c7e69bbfa63f5436a8b08e7d9542e51b3c7f8a87978360cb302a8eebe"
+    }
+  }
+}

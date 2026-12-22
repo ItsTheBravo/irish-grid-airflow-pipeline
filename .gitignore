@@ -1,0 +1,23 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime Airflow & local warehouse state
+logs/
+airflow_home/
+data/staging/
+data/warehouse/
+data/alerts/
+*.db
+*.sqlite
+*.duckdb
+
+# Environment secrets
+.env
+.env.*
+!.env.example

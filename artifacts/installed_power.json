@@ -1,0 +1,18 @@
+{
+  "what": "Generation installed in Ireland, as listed by Energy-Charts. The source of the fuel limits in config.py",
+  "source": "https://api.energy-charts.info/installed_power?country=ie&time_step=yearly",
+  "read_at_utc": "2026-12-22T19:37:30Z",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "year": "2026",
+  "installed_mw": {
+    "Hydro Run-of-River": 220,
+    "Fossil hard coal": 860,
+    "Fossil oil": 1270,
+    "Fossil peat": 250,
+    "Fossil gas": 4260,
+    "Geothermal": 20,
+    "Hydro pumped storage": 290,
+    "Others": 650,
+    "Wind onshore": 1920
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "what": "One day read live from both sources and compared with the saved copy",
+  "day": "2026-10-15",
+  "read_at_utc": "2026-12-22T17:43:28Z",
+  "checks_passed": 9,
+  "values_compared": 1014,
+  "values_different": 0,
+  "coal_series": {
+    "zeros": 46,
+    "blanks": 2
+  },
+  "met_eireann_files": {
+    "files": 6,
+    "total_mb": 16.1,
+    "last_day_published": "2026-11-30"
+  }
+}
