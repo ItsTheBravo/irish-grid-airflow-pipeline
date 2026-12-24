@@ -25,7 +25,7 @@ GitHub runs this test every time the code changes. It uses real Airflow and Post
     {"check": "enough_readings", "reason": "6 half-hours have demand and 6 have generation, at least 30 of each needed"}
   ],
   "rerun_command": "airflow backfill create --dag-id irish_grid_pipeline --from-date 2026-11-14 --to-date 2026-11-14 --reprocess-behavior failed",
-  "sent_at_utc": "2026-12-22T20:16:36Z"
+  "sent_at_utc": "2026-12-24T16:27:54Z"
 }
 ```
 
@@ -35,7 +35,7 @@ That is a real one, with a few fields left out. It's posted to a small listener 
 
 ![Airflow after the repair: all 90 columns are green](docs/img/airflow_green_backfill.png)
 
-Loading the 90 days took about 4 minutes, and the two repairs took 4 and 6 seconds. The pictures, the alert and the times all come from [this CI run](https://github.com/ItsTheBravo/irish-grid-airflow-pipeline/actions/runs/51156635007), and the results are saved in [docker_test.json](artifacts/docker_test.json).
+Loading the 90 days took about 4 minutes, and each repair took about 5 seconds. The pictures, the alert and the times all come from [this CI run](https://github.com/ItsTheBravo/irish-grid-airflow-pipeline/actions/runs/51623168010), and the results are saved in [docker_test.json](artifacts/docker_test.json).
 
 ## What the data shows
 
